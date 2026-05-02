@@ -1,0 +1,14 @@
+# infra/k8s/base/kustomization.yaml
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - ingestion-deployment.yaml
+  - api-deployment.yaml
+  - processing-deployment.yaml
+  - flink-deployment.yaml
+
+namespace: telemetry
+
+commonLabels:
+  project: satellite-telemetry

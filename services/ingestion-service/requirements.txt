@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+confluent-kafka[avro]
+python-multipart
+pydantic
+pydantic-settings
+prometheus-client
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-instrumentation-fastapi
+opentelemetry-exporter-otlp

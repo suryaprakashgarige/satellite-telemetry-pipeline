@@ -1,0 +1,7 @@
+psycopg2-binary
+confluent-kafka[avro]
+python-dotenv
+pydantic
+pandas
+pyarrow
+boto3
